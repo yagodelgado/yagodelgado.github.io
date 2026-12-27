@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yago Delgado Agudo</title>
+<meta name="description" content="Web personal de Yago Delgado Agudo, estudiante de Ingeniería y Sistemas de Datos en la UPM: experiencia, proyectos, CV, vídeo CV y blog.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F7A62'/%3E%3Cpath d='M9 8l7 9 7-9M16 17v8' stroke='%23fff' stroke-width='3.5' fill='none'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--co:#F4B942;--tint:#EFF4F1;--ink:#12241F;--soft:#51655E;--navy:#0C2B26;--blue:#0F7A62;--mid:#A5D8C6;--line:#DCE7E2}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:64px;background:#FAFCFB}
+body{margin:0;color:var(--ink);font:16.5px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;color:var(--navy);font-weight:600;font-stretch:125%;line-height:1.08;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.6vw,56px)}h3{font-size:21px;line-height:1.25}
+p{margin:0}a{color:var(--blue)}.w{max-width:1160px;margin:0 auto;padding:0 24px;width:100%}
+.lead{color:var(--soft);font-size:18px;max-width:58ch;margin-top:16px}
+.ic{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.b{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:0 24px;border-radius:99px;border:1.5px solid #0F7A62;background:#0F7A62;color:#fff;font:600 16px Archivo,sans-serif;text-decoration:none;cursor:pointer;transition:.2s}.b:hover{background:#0C2B26;border-color:#0C2B26;color:#fff}
+.b.o{background:#fff;color:var(--navy);border-color:var(--line)}.b.o:hover{border-color:var(--navy)}.b .ic,.b img{width:19px;height:19px}
+.bs{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}:focus-visible{outline:3px solid #2FA483;outline-offset:3px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}#sky{position:fixed;inset:0;z-index:-2;background:radial-gradient(90% 70% at 75% 30%,#fff,transparent),linear-gradient(160deg,#fff,#F3F6F3)}#herramientas::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:40px;background:radial-gradient(70% 60% at 75% 15%,#12584A,transparent),radial-gradient(60% 60% at 10% 95%,#0C4237,transparent),#07231F}
+section,header,article{position:relative;z-index:1}section,.hero{z-index:auto!important}section>.w,.hero>*{position:relative;z-index:1}.hero::before,#cv::before,#blog::before,#contacto::before{content:"";position:absolute;inset:0;z-index:-1}
+.hero::before{top:-64px;background:linear-gradient(180deg,#BFE6D5,#DDF2E8 65%,#fff)}#cv::before{background:#D3EEE1;border-radius:40px}#blog::before{background:#FCE9B8;border-radius:40px 40px 0 0}#contacto::before{background:linear-gradient(180deg,#FCE9B8,#F9D67F)}#blog{padding-top:110px!important;margin-top:40px}
+.slot{width:100vw;margin-inline:calc(50% - 50vw);background:url(pieza.png) center/cover no-repeat}.gl .slot{background:none}
+#pg{position:fixed;inset:0 0 auto;height:3px;background:#1B9A7A;transform-origin:left;transform:scaleX(0);z-index:9}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body><div id="sky"></div><canvas id="gl" aria-hidden="true"></canvas><div id="pg"></div>
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgb(255 255 255/.78);backdrop-filter:blur(14px);transition:background .3s}
+nav .w{display:flex;align-items:center;gap:20px;min-height:64px}nav b{margin-right:auto;font-stretch:125%;font-weight:600;color:var(--navy);white-space:nowrap}
+nav .m{display:flex;overflow-x:auto;scrollbar-width:none}nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:500;font-size:15.5px;padding:11px 12px}nav a:hover,nav a.on{color:var(--blue)}nav a.on{box-shadow:inset 0 -2px var(--blue)}
+.dk nav{background:rgb(7 35 31/.72)}.dk nav b,.dk nav a{color:#fff}.dk nav a.on{color:#8FE0C4;box-shadow:inset 0 -2px #8FE0C4}
+@media(max-width:900px){nav .w{display:block;padding-top:10px}nav .m{margin:0 -12px}html{scroll-padding-top:88px}}
+.hero{min-height:calc(100svh - 64px);display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:clamp(28px,6svh,70px) 20px 0;overflow-x:clip}
+.hero h1{font-size:clamp(38px,7.1vw,96px);line-height:1}.hero h1 span{display:inline-block;overflow:clip;vertical-align:top;padding-bottom:.12em}.hero h1 i{font-style:normal;display:inline-block;animation:up .9s cubic-bezier(.2,.8,.2,1) both}.hero h1 span+span i{animation-delay:.1s}
+@keyframes up{from{transform:translateY(110%)}}
+.hero p{color:var(--soft);font-size:clamp(17px,1.7vw,21px);margin-top:14px}.hero .slot{height:min(50svh,470px);flex:none}.hero .bs{justify-content:center;margin:30px 0 0}
+</style>
+<nav><div class="w"><b>Yago Delgado</b><div class="m"><a href="#sobre-mi">Sobre mí</a><a href="#cv">Experiencia</a><a href="#proyecto">Proyectos</a><a href="#herramientas">Herramientas</a><a href="#video">CV y vídeo</a><a href="#blog">Blog</a><a href="#contacto">Contacto</a></div></div></nav>
+<main id="home">
+<header class="hero"><div><h1><span><i>Yago</i></span> <span><i>Delgado</i></span> <span><i>Agudo</i></span></h1><p>Estudiante de Ingeniería y Sistemas de Datos en la UPM</p></div><div class="bs"><a class="b" href="#video">Ver CV</a><button class="b o vo"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg>Vídeo CV</button><a class="b o" href="https://www.linkedin.com/in/yagodelgado" target="_blank" rel="noopener"><img src="logos/linkedin.svg" alt="">LinkedIn</a></div><div class="slot"></div></header>
+
+<style>
+.ab{padding:110px 0 130px}.ab .w{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:64px;align-items:center}.me{width:100%;max-width:400px;height:auto;border-radius:50%;display:block;margin:auto}
+.ph{display:flex;align-items:center;gap:24px;margin-bottom:28px}.ph img{width:120px;height:120px;border-radius:50%}.ab p{font-size:18px}.ab p+p{margin-top:14px}
+dl{margin:30px 0 0}dl div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;padding:13px 0;border-top:1px solid var(--line)}dt{color:var(--soft);display:flex;gap:9px;align-items:center}dt .ic{width:19px;height:19px;color:var(--blue)}dd{margin:0;font-weight:500}
+@media(max-width:800px){.ab{padding:60px 0 80px}.ab .w{grid-template-columns:minmax(0,1fr);gap:20px}.me{max-width:210px;order:-1;margin:0 0 12px}.ph img{width:88px;height:88px}dl div{grid-template-columns:124px minmax(0,1fr)}}
+</style>
+<section class="ab" id="sobre-mi"><div class="w"><div class="rv"><h2 style="margin-bottom:26px">Sobre mí</h2>
+<p>Tengo 20 años, vivo en Madrid y estudio tercero en la ETSI de Telecomunicación. Trabajo con Python, SQL y bases de datos, y quiero aplicarlo a proyectos reales en una consultora tecnológica.</p>
+<p>También doy clases particulares y soy monitor de ocio. De ahí me llevo coordinarme con otros, responder de un grupo y explicar con claridad algo complicado.</p><dl><div><dt><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></svg>Busco</dt><dd>Primera experiencia como ingeniero de datos</dd></div><div><dt><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /> <path d="m9 15 2 2 4-4" /></svg>Disponible</dt><dd>Incorporación inmediata, compatible con los estudios</dd></div><div><dt><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2" /></svg>Viajar</dt><dd>Sí, tengo disponibilidad</dd></div><div><dt><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 7a16 16 20 0 1 10.98 4.362" /> <path d="M12 12a13 13 0 0 1-8.66 5" /> <path d="M16.83 13.634a16 16 0 0 1-9.267 7.328" /> <path d="M20.66 17A13 13 0 0 0 12 12a13 13 0 0 1 0-10" /> <path d="M8.17 15.366a16 16 0 0 1-1.713-11.69" /> <circle cx="12" cy="12" r="10" /></svg>Intereses</dt><dd>Deporte, actividades en grupo y viajes</dd></div></dl></div><img class="me" src="foto.jpg" alt="Foto de Yago Delgado Agudo" width="500" height="500"></div></section>
+
+<style>
+.op{padding:120px 0}
+.ax,.ln{display:grid;grid-template-columns:350px minmax(0,1fr);gap:24px;align-items:center}
+.ys{position:relative;height:28px;font-size:14px;color:var(--soft);font-weight:500}.ys span{position:absolute}
+.tl{margin-top:36px}.tl h3{padding:0 0 14px}.ln+h3{padding-top:40px}
+.ln{padding:14px 0;border-top:1px solid var(--line)}
+.ln>:first-child{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:14px;align-items:center}.ln .bx{grid-row:1/3;width:44px;height:44px;border-radius:10px;background:var(--tint);color:var(--blue);display:grid;place-items:center}.ln b{align-self:end}.ln small{align-self:start}
+button.ln{width:100%;background:none;border-width:1px 0 0;font:inherit;color:inherit;text-align:left;cursor:pointer}.ln p{grid-column:1/-1;font-size:15px;color:var(--soft);padding:4px 0 6px 58px;max-width:78ch}
+button.ln:hover b{color:var(--blue)}button.ln:hover .tr i{filter:brightness(1.18)}
+.js .tr i{transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.2,.8,.2,1)}.js .in .tr i{transform:none}
+.ln b{display:block;color:var(--navy);font-weight:600;line-height:1.35}.ln small{display:block;font-size:14px;color:var(--soft)}
+.tr{display:block;position:relative;height:24px}.tr i{position:absolute;inset-block:3px;border-radius:9px;background:#0F7A62}
+.cv2{margin-top:56px}.cv2>h3{margin-bottom:20px}.ids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.lv{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin:8px 0 6px}
+.lv span{height:30px;display:grid;place-items:center;font-size:13px;font-weight:600;background:var(--tint);color:var(--soft);border-radius:4px}
+.lv .f{background:#0F7A62;color:#fff}.lg{margin-bottom:20px}.lg small{font-size:14px;color:var(--soft)}
+.doc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center;margin-top:64px;border-top:1px solid var(--line);padding-top:56px}
+.doc img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+
+.doc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center;margin-top:40px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:48px}.doc img{width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 20px 50px rgb(12 43 38/.16)}.doc h3{font-size:30px}
+@media(max-width:800px){.op{padding:80px 0}.ax,.ln{grid-template-columns:minmax(0,1fr);gap:8px}.ax>:first-child{display:none}.ids{grid-template-columns:minmax(0,1fr);gap:12px}.doc{grid-template-columns:minmax(0,1fr);gap:32px;padding:28px 22px}}
+</style>
+<section class="op" id="cv"><div class="w"><h2>Experiencia y formación</h2><p class="lead">Pulsa en cada trabajo para ver qué hago o qué hice.</p>
+<div class="tl"><div class="ax"><span></span><div class="ys"><span style="left:0%">2022</span><span style="left:20%">2023</span><span style="left:40%">2024</span><span style="left:60%">2025</span><span style="left:80%">2026</span></div></div><h3>Experiencia</h3><button class="ln rv" aria-expanded="false"><span><span class="bx"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 21 14 3" /> <path d="M20.5 21 10 3" /> <path d="M15.5 21 12 15l-3.5 6" /> <path d="M2 21h20" /></svg></span><b>Monitor de ocio y tiempo libre</b><small>Arcinature, 2025 – actualidad</small></span><span class="tr"><i style="left:60.0%;width:40.0%"></i></span><p hidden>Planifico y dinamizo actividades educativas para grupos de niños y jóvenes. Me coordino con el equipo de monitores y respondo de la seguridad del grupo.</p></button><button class="ln rv" aria-expanded="false"><span><span class="bx"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></svg></span><b>Monitor de ocio y tiempo libre</b><small>Dinamo, 2025 – actualidad</small></span><span class="tr"><i style="left:68.3%;width:31.7%"></i></span><p hidden>Organizo actividades de grupo y atiendo a los participantes y a sus familias.</p></button><button class="ln rv" aria-expanded="false"><span><span class="bx"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762" /></svg></span><b>Captador de socios para ONG</b><small>Wesser &amp; Company, abril – junio 2025</small></span><span class="tr"><i style="left:65.0%;width:5.0%"></i></span><p hidden>Comunicación directa con el público y trabajo por objetivos dentro de un equipo comercial.</p></button><button class="ln rv" aria-expanded="false"><span><span class="bx"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg></span><b>Monitor de ocio y tiempo libre</b><small>Temps, 2024 – actualidad</small></span><span class="tr"><i style="left:40.0%;width:60.0%"></i></span><p hidden>Dinamizo actividades de ocio y cuido de grupos de niños.</p></button><button class="ln rv" aria-expanded="false"><span><span class="bx"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></span><b>Profesor particular</b><small>2022 – actualidad</small></span><span class="tr"><i style="left:0.0%;width:100.0%"></i></span><p hidden>Preparo sesiones personalizadas, resuelvo dudas y sigo el progreso de cada alumno.</p></button><h3>Formación</h3><div class="ln rv"><div><span class="bx"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /> <path d="M22 10v6" /> <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg></span><b>Grado en Ingeniería y Sistemas de Datos</b><small>UPM, 2024 – actualidad</small></div><div class="tr"><i style="left:53.3%;width:46.7%"></i></div></div><div class="ln rv"><div><span class="bx"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></svg></span><b>Diploma de Monitor de Ocio</b><small>Arco y Tiempo Libre, 310 horas, 2023 – 2024</small></div><div class="tr"><i style="left:20.0%;width:40.0%"></i></div></div><div class="ln rv"><div><span class="bx"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-3a2 2 0 0 0-4 0v3" /> <path d="M18 4.933V21" /> <path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6" /> <path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11" /> <path d="M6 4.933V21" /> <circle cx="12" cy="9" r="2" /></svg></span><b>Bachillerato</b><small>2022 – 2024</small></div><div class="tr"><i style="left:13.3%;width:36.7%"></i></div></div></div>
+<div class="cv2"><h3 style="display:flex;gap:10px;align-items:center"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6" /> <path d="m4 14 6-6 2-3" /> <path d="M2 5h12" /> <path d="M7 2h1" /> <path d="m22 22-5-10-5 10" /> <path d="M14 18h6" /></svg>Idiomas</h3><div class="ids"><div class="lg"><b>Inglés</b>, B2<div class="lv" data-n="4"></div><small>Cambridge B2 First<br>Trinity GESE 9<br>Inmersión lingüística en Irlanda</small></div><div class="lg"><b>Español</b>, nativo<div class="lv" data-n="6"></div></div><div class="lg"><b>Neerlandés</b>, básico<br><small>Comprensión y conversación sencillas</small></div></div></div>
+
+</div></section>
+
+<style>
+#proyecto{padding-bottom:120px}.pcs{display:grid;gap:28px;margin-top:20px}
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);background:#fff;border:1px solid var(--line);border-radius:32px;overflow:hidden;min-height:480px}article.pc{position:relative;max-width:none;padding:0}.pc>*{margin:0!important;max-width:none!important}
+.tx{padding:clamp(26px,4vw,48px);display:flex;flex-direction:column;align-items:flex-start}.tx h3{font-size:clamp(25px,2.9vw,36px)}article.pc .tx p{margin-top:16px;font-size:17px;color:var(--soft)}.ch{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.ch span{display:flex;align-items:center;gap:8px;background:var(--tint);border-radius:99px;padding:7px 14px;font-size:15px;font-weight:500}.ch img{width:19px;height:19px}.tx .bs{margin-top:auto;padding-top:28px}
+.vz{background:#0C3B33;color:#fff;padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;justify-content:center}.pc:nth-child(2) .vz{background:#11604F}.pc:nth-child(3) .vz{background:#4A5A1E}.pc:nth-child(4) .vz{background:#2F6B3F}.pc:nth-child(5) .vz{background:#2C3B37}
+article.pc .vt{font-size:clamp(19px,2vw,24px);font-weight:600;font-stretch:112%;line-height:1.25;margin:0 0 26px}.vz small{display:block;margin-top:22px;font-size:14px;color:rgb(255 255 255/.82)}.pn img{width:100%;height:auto;display:block;border-radius:12px}
+.sw{display:flex;gap:6px;background:rgb(255 255 255/.12);border-radius:99px;padding:5px;margin-bottom:26px;align-self:flex-start}.sw button{border:0;background:none;color:#fff;font:600 15px Archivo,sans-serif;min-height:42px;padding:0 18px;border-radius:99px;cursor:pointer}.sw [aria-pressed=true]{background:#fff;color:#0C3B33}
+.vb>div{display:grid;grid-template-columns:128px minmax(0,1fr) 66px;gap:12px;align-items:center;padding:7px 0;font-size:15.5px;opacity:1!important;transform:none!important}.vb i{height:26px;width:var(--w);border-radius:6px;background:rgb(255 255 255/.38);transform-origin:left;transition:transform 1s cubic-bezier(.2,.8,.2,1)}.vb .h i{background:#fff}.vb b{text-align:right;font-variant-numeric:tabular-nums}.js .vb .rv:not(.in) i{transform:scaleX(0)}
+.fl{list-style:none;padding:0;margin:0;display:grid;gap:34px}article.pc .fl li{display:flex;gap:20px;align-items:center;position:relative;font-size:18px}.fl em{flex:none;width:68px;height:68px;border-radius:50%;background:#fff;color:#0C2B26;display:grid;place-items:center;z-index:1}.fl em img{width:36px;height:36px}.fl em .ic{width:30px;height:30px}.fl b{display:block}.fl small{margin:2px 0 0;font-size:15px}.fl li:not(:last-child)::before{content:"";position:absolute;left:33px;top:68px;height:34px;width:2px;background:rgb(255 255 255/.4)}.fl li:not(:last-child)::after{content:"";position:absolute;left:29px;top:62px;width:10px;height:10px;border-radius:50%;background:#FFE09A;animation:dn 1.8s linear infinite}@keyframes dn{to{top:100px}}
+#pt{display:flex;gap:8px;margin:32px -4px 0;overflow-x:auto;scrollbar-width:none;padding:4px}#pt button{flex:1 0 auto;min-height:50px;padding:0 20px;border-radius:99px;border:1.5px solid var(--line);background:#fff;color:var(--navy);font:600 16px Archivo,sans-serif;cursor:pointer;transition:.2s}#pt button:hover{border-color:var(--navy)}#pt [aria-selected=true]{background:#0C2B26;border-color:#0C2B26;color:#fff}
+.pc:not([hidden]){animation:pi .45s cubic-bezier(.2,.8,.2,1)}@keyframes pi{from{opacity:0;transform:translateY(16px)}}
+@media(max-width:899px){.pc{grid-template-columns:minmax(0,1fr)}.tx .bs{margin-top:0}.vb>div{grid-template-columns:104px minmax(0,1fr) 58px;gap:8px;font-size:14.5px}}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;color:var(--soft);font-size:15px}.kp b{display:block;font-size:clamp(28px,4vw,44px);line-height:1.2;font-weight:600;color:var(--navy);font-variant-numeric:tabular-nums}
+.pp{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));text-align:center;position:relative}
+.pp li{position:relative}.pp span{position:relative;z-index:1;width:68px;height:68px;margin:0 auto 12px;border-radius:50%;background:#fff;border:2px solid #0F7A62;color:#0F7A62;display:grid;place-items:center}.pp span img{width:34px;height:34px;border-radius:0}.pp span .ic{width:30px;height:30px}
+.pp b,.pp small{display:block}.pp b{color:var(--navy);font-weight:600}.pp small{margin:0!important}
+.pp li:not(:last-child)::before{content:"";position:absolute;top:33px;left:50%;width:100%;height:2px;background:var(--mid)}
+.pp li:not(:last-child)::after{content:"";position:absolute;top:29px;left:50%;width:10px;height:10px;border-radius:50%;background:#0F7A62;animation:fl 2.4s linear infinite}
+@keyframes fl{from{left:50%}to{left:150%}}
+@media(max-width:800px){.kp{grid-template-columns:1fr 1fr}.pp{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:30px}.pp li:nth-child(3)::before,.pp li:nth-child(3)::after{display:none}}
+
+article .pp{margin:36px auto}
+</style>
+<section class="op" id="proyecto"><div class="w"><h2>Proyectos</h2><p class="lead">Cinco trabajos de la carrera y por mi cuenta. Elige el que quieras ver.</p><div id="pt" role="tablist" aria-label="Proyectos"><button role="tab" aria-controls="p0" aria-selected="true" tabindex="0">España</button><button role="tab" aria-controls="p1" aria-selected="false" tabindex="-1">Madrid</button><button role="tab" aria-controls="p2" aria-selected="false" tabindex="-1">Machine learning</button><button role="tab" aria-controls="p3" aria-selected="false" tabindex="-1">Películas</button><button role="tab" aria-controls="p4" aria-selected="false" tabindex="-1">SuperRent</button></div><div class="pcs"><article class="pc" id="p0" role="tabpanel"><div class="tx"><h3>Contratos públicos de España</h3><p>Reúno las adjudicaciones de todo el país para ver cuántas empresas compiten. En cuatro de cada diez lotes se presenta solo una. Con esos datos he entrenado un predictor que, dada una licitación, propone qué empresas tienen más opciones de ganarla.</p><div class="ch"><span><img src="logos/python.svg" alt="">Python</span><span><img src="logos/pandas.svg" alt="">pandas</span><span><img src="logos/sqlite.svg" alt="">SQL</span><span><img src="logos/sklearn.svg" alt="">scikit-learn</span></div><div class="bs"><a class="b" href="#contratos-publicos">Leer cómo lo hice</a></div></div><div class="vz"><div class="sw" role="group" aria-label="Vista"><button aria-pressed="true">Los datos</button><button aria-pressed="false">El predictor</button></div><div class="pn"><img src="dashboard.png" width="2080" height="992" alt="Panel con 72.494 lotes, 23.665 empresas ganadoras, 5.241 organismos y un 42 % de lotes con una sola oferta."></div><div class="pn" hidden><p class="vt">¿Cuántas veces está el ganador real entre las 5 empresas propuestas?</p><div class="vb"><div class="rv h"><span>Predictor</span><i style="--w:89.8%"></i><b>35,9 %</b></div><div class="rv"><span>Regla simple</span><i style="--w:60.8%"></i><b>24,3 %</b></div><div class="rv"><span>Las más grandes</span><i style="--w:5.8%"></i><b>2,3 %</b></div></div><small>Sobre licitaciones que el modelo no había visto, en empresas que ya habían ganado algún contrato. En desarrollo.</small></div></div></article><article class="pc" id="p1" role="tabpanel" hidden><div class="tx"><h3>En qué gasta Madrid</h3><p>Análisis de los 4.830 contratos menores del Ayuntamiento de Madrid en 2025: 35,5 millones de euros. Un panel interactivo muestra quién gasta, quién cobra y qué casos conviene revisar.</p><div class="ch"><span><img src="logos/python.svg" alt="">Python</span><span><img src="logos/pandas.svg" alt="">pandas</span><span><img src="logos/plotly.svg" alt="">Plotly</span></div><div class="bs"><button class="b" id="mo">Abrir el panel</button></div></div><div class="vz"><p class="vt">En tres de cada cuatro contratos se presentó una sola empresa</p><div class="vb"><div class="rv h"><span>1 oferta</span><i style="--w:92.5%"></i><b>74 %</b></div><div class="rv"><span>2 ofertas</span><i style="--w:18.8%"></i><b>15 %</b></div><div class="rv"><span>3 ofertas</span><i style="--w:12.5%"></i><b>10 %</b></div><div class="rv"><span>4</span><i style="--w:1.2%"></i><b>1 %</b></div><div class="rv"><span>5 o más</span><i style="--w:1.2%"></i><b>1 %</b></div></div><small>Porcentaje de contratos según el número de ofertas. Datos abiertos del Ayuntamiento de Madrid.</small></div></article><article class="pc" id="p2" role="tabpanel" hidden><div class="tx"><h3>Predecir quién contrata un depósito</h3><p>Reto de machine learning en equipo con 36.188 clientes de un banco. Dejamos fuera la duración de la llamada, aunque subía la nota: solo se conoce al colgar, así que no ayuda a decidir a quién llamar.</p><div class="ch"><span><img src="logos/python.svg" alt="">Python</span><span><img src="logos/sklearn.svg" alt="">scikit-learn</span><span>CatBoost</span><span>Kaggle</span></div></div><div class="vz"><p class="vt">Ajustados igual, los modelos casi empatan (F1 macro)</p><div class="vb"><div class="rv h"><span>Ensemble</span><i style="--w:87.7%"></i><b>0,719</b></div><div class="rv"><span>Árbol de decisión</span><i style="--w:87.2%"></i><b>0,715</b></div><div class="rv"><span>SVM lineal</span><i style="--w:86.3%"></i><b>0,708</b></div><div class="rv"><span>Naive Bayes</span><i style="--w:85.7%"></i><b>0,703</b></div></div><small>Validación cruzada de 5 particiones. En Kaggle, el ensemble obtuvo 0,728.</small></div></article><article class="pc" id="p3" role="tabpanel" hidden><div class="tx"><h3>Películas con datos de Wikidata</h3><p>Práctica de bases de datos: una web para buscar, valorar y comentar películas. Las guarda en MongoDB y, al abrir una ficha, consulta Wikidata para añadir el país, el guionista o la música.</p><div class="ch"><span><img src="logos/flask.svg" alt="">Flask</span><span><img src="logos/mongodb.svg" alt="">MongoDB</span><span><img src="logos/sparql.svg" alt="">SPARQL</span></div></div><div class="vz"><ol class="fl"><li><em><img src="logos/flask.svg" alt=""></em><span><b>Abres una película</b><small>Flask recibe la petición</small></span></li><li><em><img src="logos/mongodb.svg" alt=""></em><span><b>Ficha y valoraciones</b><small>MongoDB devuelve el documento</small></span></li><li><em><img src="logos/sparql.svg" alt=""></em><span><b>Datos que faltan</b><small>SPARQL los pide a Wikidata</small></span></li></ol></div></article><article class="pc" id="p4" role="tabpanel" hidden><div class="tx"><h3>SuperRent, alquiler de coches</h3><p>Web hecha con Flask para una práctica: catálogo, formularios con avisos y subida de fotos. Cada imagen se comprueba y se adapta antes de guardarse.</p><div class="ch"><span><img src="logos/flask.svg" alt="">Flask</span><span><img src="logos/python.svg" alt="">Python</span><span>HTML y CSS</span></div></div><div class="vz"><ol class="fl"><li><em><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12" /> <path d="m17 8-5-5-5 5" /> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /></svg></em><span><b>Subes una foto</b><small>JPG, PNG o GIF</small></span></li><li><em><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></svg></em><span><b>Se comprueba</b><small>Formato y máximo de 5 MB</small></span></li><li><em><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2" /> <circle cx="9" cy="9" r="2" /> <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" /></svg></em><span><b>Se guarda</b><small>Nombre único y miniatura de 200 px</small></span></li></ol></div></article></div></div></section>
+
+<style>
+#herramientas{padding:130px 0 46vh;color:#fff}#herramientas h2{color:#fff}#herramientas .lead{color:#C3DCD3}.tb{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.tb button{display:flex;align-items:center;gap:10px;font:600 16px Montserrat,sans-serif;min-height:48px;padding:0 22px;border-radius:8px;border:1.5px solid var(--line);background:none;color:var(--ink);cursor:pointer;transition:.2s}
+.tb img{width:26px;height:26px;padding:3px;background:#fff;border-radius:6px}.tb button:hover{border-color:var(--blue);color:var(--blue)}.tb [aria-selected=true],.tb [aria-selected=true]:hover{background:#17433A;border-color:#17433A;color:#fff}
+.lab{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);margin-top:20px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.lab pre{margin:0;background:rgb(3 22 18/.88);color:#E4F2EC;padding:28px;font:14.5px/1.75 ui-monospace,Menlo,Consolas,monospace;min-height:290px;white-space:pre-wrap;overflow-wrap:anywhere}
+.lab pre em{font-style:normal;color:#8ED9BE}.lab pre u{text-decoration:none;color:#F7D488}
+.out{padding:28px;display:flex;flex-direction:column}.out>b{color:var(--navy)}.out>p{color:var(--soft);font-size:15px;margin:4px 0 20px}
+.rw{display:grid;grid-template-columns:76px minmax(0,1fr) 60px;gap:10px;align-items:center;margin-bottom:12px;font-size:15px}
+.rw i{height:18px;border-radius:3px;background:var(--mid);transform-origin:left}.rw:first-child i{background:#0F7A62}.rw span:last-child{text-align:right;font-weight:600}
+.run i{animation:gr .7s cubic-bezier(.2,.8,.2,1) both}.run .rw:nth-child(2) i{animation-delay:.08s}.run .rw:nth-child(3) i{animation-delay:.16s}.run .rw:nth-child(4) i{animation-delay:.24s}
+@keyframes gr{from{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){.run i{animation:none}}
+@media(max-width:800px){.lab{grid-template-columns:minmax(0,1fr)}.lab pre{font-size:13px;padding:20px;min-height:250px}.out{padding:22px}.tb button{padding:0 16px}}
+
+#herramientas .tb button{color:#fff;border-color:rgb(255 255 255/.25);background:rgb(12 59 50/.85);border-radius:99px;font-family:Archivo,sans-serif;backdrop-filter:blur(8px)}#herramientas .tb button:hover{border-color:#fff}#herramientas .tb [aria-selected=true]{background:#F4B942;border-color:#F4B942;color:#0C2B26}
+.lab{border-color:rgb(255 255 255/.16);border-radius:24px;background:rgb(10 48 41/.82);backdrop-filter:blur(18px)}.out>b{color:#fff;font-size:22px;font-stretch:125%;font-weight:600}.out>p{color:#C3DCD3}.rw i{background:#5C9C8A}.rw:first-child i{background:#F4B942}
+#tp h3{color:#fff;font-size:22px;margin-bottom:18px}#us{display:grid;gap:10px}.lab pre{min-height:340px}@media(max-width:800px){.lab pre{min-height:0}}@media(min-width:1000px){#herramientas .tb{gap:8px}#herramientas .tb button{padding:0 14px;gap:8px;font-size:15.5px}}
+.uc{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;text-align:left;padding:13px 18px;border:0;border-radius:16px;background:#D3EEE1;color:#0C2B26;font:500 15px/1.4 Archivo,sans-serif;cursor:pointer;transition:background .2s;animation:pi .4s cubic-bezier(.2,.8,.2,1) backwards}.uc b{display:block;font-size:16.5px}.uc i{font-style:normal;font-weight:600;text-decoration:underline;text-underline-offset:4px}.uc:hover{background:#F4B942}
+#herramientas #sl2{position:absolute;left:0;bottom:0;height:35vh;margin:0;pointer-events:none;background:none}#herramientas>.w{position:relative;z-index:1}
+@media(max-width:800px){#herramientas{padding:80px 0 40vh}}
+</style>
+<section id="herramientas"><div class="slot" id="sl2" data-e="1"></div><div class="w"><h2>Herramientas</h2><p class="lead">Elige una y busca en qué proyectos la he usado.</p>
+<div class="tb" role="tablist" id="tabs"></div><div id="tp" role="tabpanel"><div class="lab"><pre id="code"></pre><div class="out"><h3 id="ut" aria-live="polite"></h3><div id="us"></div></div></div></div><p class="lead" style="font-size:14.5px">El código es un ejemplo de cómo buscaría en cada herramienta los proyectos donde la he usado. Pulsa un proyecto para abrirlo.</p></div></section>
+
+<style>#video{padding-bottom:70px}#blog{padding-top:20px}dialog{border:0;padding:0;background:#07231F;border-radius:20px;width:min(1100px,94vw);max-width:none;color:#fff;overflow:hidden}dialog::backdrop{background:rgb(7 35 31/.78);backdrop-filter:blur(6px)}dialog header{display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 22px;font-weight:600}dialog header button{width:44px;height:44px;border:0;border-radius:50%;background:rgb(255 255 255/.12);color:#fff;font-size:22px;cursor:pointer}
+dialog video{display:block;width:100%;aspect-ratio:16/9;max-height:80vh;background:#000}dialog iframe{display:block;width:100%;height:80vh;border:0;background:#0b1626}
+.vl{width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;background:none;border:0;border-bottom:1px solid var(--line);padding:44px 0;text-align:left;cursor:pointer;font:inherit;color:inherit}.vl b{display:block;font-size:clamp(26px,3vw,36px);font-stretch:125%;font-weight:600;letter-spacing:-.02em;line-height:1.1;color:var(--navy)}.vl small{font-size:18px;color:var(--soft)}.vl i{flex:none;width:84px;height:84px;border-radius:50%;background:var(--co);color:#0C2B26;display:grid;place-items:center;transition:transform .25s}.vl i .ic{width:32px;height:32px;fill:currentColor}.vl:hover i{transform:scale(1.1)}
+.en{display:block;border-radius:28px;background:#fff;border:1px solid var(--line);padding:clamp(26px,4vw,48px);margin-top:36px;text-decoration:none;color:var(--soft);transition:.25s}.en h3{font-size:clamp(22px,3vw,34px);margin:10px 0 12px;max-width:24ch}.en:hover{background:#0C2B26;color:#BFDACF}.en:hover h3{color:#fff}</style>
+<section class="op" id="video"><div class="w"><h2>CV y vídeo CV</h2><div class="doc rv"><div><h3>CV en documento</h3><p class="lead">La versión completa, en una página.</p><div class="bs"><a class="b" href="cv-yago-delgado.pdf" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg>Abrir en PDF</a></div></div><img src="cv.png" alt="Currículum de Yago Delgado Agudo en una página" loading="lazy" width="1240" height="1754"></div><button class="vl vo"><span><b>Vídeo CV</b><small>Me presento en 2 minutos y 17 segundos</small></span><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></i></button></div></section>
+<section class="op" id="blog"><div class="w"><h2>Blog</h2><a class="en rv" href="#contratos-publicos"><small>27 de diciembre de 2026</small><h3>De 439 ficheros XML a una base de datos: contratos públicos con Python</h3><span>Qué pasa entre descargar unos datos abiertos y poder hacerles una pregunta.</span></a></div></section>
+</main>
+<style>article{max-width:720px;margin:0 auto;padding:56px 20px 88px}
+article h1{font-size:clamp(30px,5vw,44px);margin:20px 0 10px}article h2{font-size:25px;margin:40px 0 12px}
+article p,article li{font-size:17px}article p{margin-top:14px}article .m{color:var(--soft);font-size:15px}
+.br{display:grid;grid-template-columns:78px minmax(0,1fr) 48px;gap:12px;align-items:center;margin-top:10px;font-size:15px}.br i{height:20px;border-radius:3px;background:var(--mid)}.br:first-child i{background:#0F7A62}
+article{max-width:none}#post>*{max-width:680px;margin-left:auto!important;margin-right:auto!important}#post>a{display:block}article h1{font-size:clamp(28px,4.4vw,42px)}</style>
+<article id="post" hidden><a href="#blog">Volver al blog</a>
+<h1>De 439 ficheros XML a una base de datos: contratos públicos con Python</h1><p class="m">Yago Delgado Agudo, 27 de diciembre de 2026</p>
+<p>¿Cuántas empresas se presentan a un contrato público? Los datos para responder son abiertos: los publica la Plataforma de Contratación del Sector Público. Pero entre descargarlos y poder preguntarles algo hay bastante trabajo de ingeniería de datos.</p>
+<h2>El punto de partida</h2><p>Usé los paquetes de septiembre a noviembre de 2026: 439 ficheros XML que ocupan 6,4 GB. Cada fichero contiene hasta 500 licitaciones, con la información repartida en muchos niveles.</p>
+<h2>El problema de las versiones</h2><p>Una licitación aparece una vez por cada modificación. Si se publica, se corrige y después se adjudica, está tres veces. Contarlas todas daría un resultado falso, así que el pipeline se queda solo con la última versión de cada una.</p>
+<p>También hay que igualar los identificadores de las empresas, porque un mismo NIF puede venir con guiones, espacios o minúsculas. Sin ese paso, una empresa se contaría como varias.</p>
+<h2>El recorrido de los datos</h2><ol class="pp"><li><span><img src="logos/python.svg" alt=""></span><b>Descargar</b><small>Python</small></li><li><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 12.5 8 15l2 2.5" /> <path d="m14 12.5 2 2.5-2 2.5" /></svg></span><b>Leer</b><small>lxml</small></li><li><span><img src="logos/pandas.svg" alt=""></span><b>Limpiar</b><small>pandas</small></li><li><span><img src="logos/sqlite.svg" alt=""></span><b>Guardar</b><small>SQLite</small></li><li><span><img src="logos/matplotlib.svg" alt=""></span><b>Analizar</b><small>matplotlib</small></li><li><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" /> <circle cx="18" cy="19" r="3" /> <circle cx="6" cy="5" r="3" /></svg></span><b>Recomendar</b><small>El predictor</small></li></ol><ol><li>Python descarga los ficheros.</li><li>lxml los lee y extrae el organismo, la provincia, la empresa ganadora y el número de ofertas.</li><li>pandas elimina los duplicados y ordena los campos.</li><li>El resultado se guarda en SQLite, donde ya se puede consultar con SQL.</li></ol>
+<h2>Lo que dicen los datos</h2><p>Quedan 72.494 lotes adjudicados desde enero de 2025 por 5.241 organismos. En el 42 % se presentó una sola empresa.</p>
+<div style="margin-top:22px"><div class="br"><span>1 oferta</span><i></i><b>42 %</b></div><div class="br"><span>2 ofertas</span><i style="width:43%"></i><b>18 %</b></div><div class="br"><span>3 ofertas</span><i style="width:31%"></i><b>13 %</b></div></div>
+<p>Con una sola oferta, la administración no tiene con qué comparar. Los datos no explican por qué ocurre: tampoco indican qué empresas se presentaron y perdieron, solo quién ganó.</p>
+<h2>El siguiente paso</h2><p>Con el historial de contratos he entrenado un predictor: dada una licitación, propone qué empresas tienen más opciones de ganarla. En licitaciones que no había visto, el ganador real está entre las cinco primeras el 35,9 % de las veces, frente al 24,3 % de una regla simple, contando solo empresas que ya habían ganado antes.</p><p>Todavía está en desarrollo. Predice quién suele ganar, no quién es la mejor empresa, y no puede acertar con quien gana por primera vez. Lo siguiente es añadir más meses de datos.</p></article>
+<style>#contacto{min-height:96vh;display:flex;flex-direction:column;justify-content:space-between;padding:110px 0 0;overflow-x:clip}#contacto h2{font-size:clamp(44px,8vw,96px)}#contacto .slot{height:min(42vh,400px);flex:none;margin-inline:0}.ct{display:grid;gap:14px;margin-top:36px;font-size:clamp(17px,1.8vw,21px);font-weight:500}.ct div{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;overflow-wrap:anywhere}.ct img{width:22px;height:22px}
+@media(max-width:800px){#contacto{padding-top:80px}}</style>
+<section id="contacto"><div class="w"><div><h2>Escríbeme.</h2><p class="lead">Busco mi primera experiencia como ingeniero de datos.</p><div class="ct"><!-- CORREO --><div><img src="logos/linkedin.svg" alt="">linkedin.com/in/yagodelgado</div></div><div class="bs"><a class="b" href="https://www.linkedin.com/in/yagodelgado" target="_blank" rel="noopener">Escribirme por LinkedIn</a><a class="b o" href="cv-yago-delgado.pdf" target="_blank" rel="noopener">CV en PDF</a></div></div></div><div class="slot"></div></section>
+<dialog id="vd"><header>Vídeo CV<button aria-label="Cerrar">×</button></header><video controls playsinline preload="none" src="video-cv.mp4"></video></dialog>
+<dialog id="md"><header>Contratos menores de Madrid, 2025<button aria-label="Cerrar">×</button></header><div></div></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),H=document.documentElement;
+const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;'),hl=t=>esc(t).split(/("[^"]*"|'[^']*')/).map((p,i)=>i%2?`<u>${p}</u>`:p.replace(/\b(import|from|for|in|if|def|return|JOIN|ON|find|query|fit_transform|treemap|jsonify|as|SELECT|COUNT|count|AS|FROM|WHERE|GROUP|ORDER|BY|DESC|LIMIT|MATCH|RETURN|PREFIX|aggregate|value_counts|head)\b/g,'<em>$1</em>').replace(/\$(group|sum|sort|limit|match|ne)/g,'<em>$$$1</em>')).join('');
+
+const PN=['Contratos públicos de España','En qué gasta Madrid','Machine learning','Películas con Wikidata','SuperRent'];
+const HX=[
+ ['Python','python',`proyectos = [
+    {"nombre": "SuperRent",
+     "herramientas": ["Python", "Flask"]},
+    # ... y los otros cuatro
+]
+
+[
+    p["nombre"]
+    for p in proyectos
+    if "Python" in p["herramientas"]
+]`,[[0,'Leer 439 ficheros XML y montar la base de datos'],[1,'Generar el panel interactivo'],[2,'Preparar los datos y entrenar los modelos'],[3,'Programar la web'],[4,'Comprobar y adaptar las fotos']]],
+ ['SQL','sqlite',`SELECT p.nombre, u.para_que
+FROM proyectos p
+JOIN usos u ON u.proyecto_id = p.id
+WHERE u.herramienta = 'SQL'
+ORDER BY p.id;`,[[0,'Guardar los lotes en SQLite y consultarlos']]],
+ ['pandas','pandas',`import pandas as pd
+
+usos = pd.DataFrame(lista_de_usos)
+
+usos.loc[
+    usos["herramienta"] == "pandas",
+    ["proyecto", "para_que"]
+]`,[[0,'Limpiar y contar las adjudicaciones'],[1,'Analizar los 4.830 contratos menores']]],
+ ['scikit-learn','sklearn',`from sklearn.preprocessing import MultiLabelBinarizer
+
+mlb = MultiLabelBinarizer()
+X = mlb.fit_transform(
+    [p["herramientas"] for p in proyectos])
+
+col = list(mlb.classes_).index("scikit-learn")
+[p["nombre"]
+ for p, fila in zip(proyectos, X)
+ if fila[col]]`,[[0,'Entrenar el predictor de ganadores'],[2,'Comparar modelos con validación cruzada']]],
+ ['MongoDB','mongodb',`db.proyectos.find(
+  { herramientas: "MongoDB" },
+  { _id: 0, nombre: 1, para_que: 1 }
+)`,[[3,'Guardar las películas y sus valoraciones']]],
+ ['SPARQL','sparql',`PREFIX ex: <http://example.org/>
+
+SELECT ?nombre ?para_que
+WHERE {
+  ?uso ex:herramienta "SPARQL" ;
+       ex:proyecto ?p ;
+       ex:para_que ?para_que .
+  ?p ex:nombre ?nombre .
+}`,[[3,'Pedir a Wikidata los datos que faltan']]],
+ ['Flask','flask',`@app.get("/proyectos/<usa>")
+def buscar(usa):
+    return jsonify([
+        p["nombre"]
+        for p in proyectos
+        if usa in p["herramientas"]
+    ])
+
+# GET /proyectos/Flask`,[[3,'Recibir las peticiones y mostrar las fichas'],[4,'Catálogo, formularios y subida de fotos']]],
+ ['Plotly','plotly',`import plotly.express as px
+
+px.treemap(
+    usos[usos["herramienta"] == "Plotly"],
+    path=["herramienta", "proyecto"]
+)`,[[1,'Dibujar los gráficos del panel']]]];
+$('tabs').innerHTML=HX.map((t,i)=>`<button role="tab" id="t${i}" aria-controls="tp"><img src="logos/${t[1]}.svg" alt="">${t[0]}</button>`).join('');
+const tabs=[...$('tabs').children];
+const pick=i=>{const [n,,q,us]=HX[i];tabs.forEach((b,j)=>{b.setAttribute('aria-selected',i===j);b.tabIndex=i===j?0:-1});
+ $('code').innerHTML=hl(q);$('ut').textContent=`Dónde he usado ${n}`;
+ $('us').innerHTML=us.map(([k,d],j)=>`<button class="uc" data-p="${k}" style="animation-delay:${j*60}ms"><span><b>${PN[k]}</b>${d}</span><i>Ver</i></button>`).join('')};
+tabs.forEach((b,i)=>{b.onclick=()=>pick(i);b.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=(i+d+HX.length)%HX.length;pick(n);tabs[n].focus()}}});pick(0);
+$('us').onclick=e=>{const c=e.target.closest('.uc');if(c){sp(+c.dataset.p);$('proyecto').scrollIntoView()}};
+
+document.querySelectorAll('.lv').forEach(e=>e.innerHTML=['A1','A2','B1','B2','C1','C2'].map((l,i)=>`<span class="${i<e.dataset.n?'f':''}">${l}</span>`).join(''));
+H.classList.add('js');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,f=n=>n===42?'42 %':n.toLocaleString('es-ES',{useGrouping:'always'});
+const cnt=b=>{const n=+b.dataset.n,t0=performance.now();if(calm)return;const st=t=>{const k=Math.max(0,Math.min(1,(t-t0)/1200)),v=Math.round(n*(1-(1-k)**3));b.textContent=n===42?v+' %':f(v);if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(b=>b.closest('.kp')&&cnt(b))}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+document.querySelectorAll('button.ln').forEach(b=>b.onclick=()=>{const p=b.querySelector('p');p.hidden=!p.hidden;b.setAttribute('aria-expanded',!p.hidden)});
+const nv=[...document.querySelectorAll('nav a')],her=$('herramientas');
+const sc=()=>{const vh=innerHeight;$('pg').style.transform=`scaleX(${H.scrollTop/Math.max(1,H.scrollHeight-vh)})`;let c='';if($('home').hidden)c='blog';else nv.forEach(a=>{const e=$(a.hash.slice(1));if(e&&e.getBoundingClientRect().top<vh*.4)c=a.hash.slice(1)});if(H.scrollTop+vh>H.scrollHeight-60)c='contacto';nv.forEach(a=>a.classList.toggle('on',a.hash==='#'+c));
+const r=her.getBoundingClientRect();H.classList.toggle('dk',r.height>0&&r.top<=32&&r.bottom>=32)};
+addEventListener('scroll',sc,{passive:true});addEventListener('resize',sc);sc();
+const go=()=>{const h=location.hash.slice(1),p=h==='contratos-publicos',was=!$('post').hidden;if(h==='contacto')return;$('post').hidden=!p;$('home').hidden=p;if(p)scrollTo({top:0,behavior:'instant'});else if(was&&h)$(h)?.scrollIntoView({behavior:'instant'});sc()};
+addEventListener('hashchange',go);go();
+const vd=$('vd'),v=vd.querySelector('video'),md=$('md');
+document.querySelectorAll('.vo').forEach(b=>b.onclick=()=>{vd.showModal();v.play().catch(()=>{})});vd.addEventListener('close',()=>v.pause());
+$('mo').onclick=()=>{const d=md.querySelector('div');if(!d.firstChild)d.innerHTML='<iframe src="madrid.html" title="Panel de contratos menores de Madrid"></iframe>';md.showModal()};
+[vd,md].forEach(d=>d.addEventListener('click',e=>{if(e.target===d||e.target.closest('header button'))d.close()}));
+document.querySelectorAll('.sw button').forEach((b,i,a)=>b.onclick=()=>{a.forEach((x,j)=>x.setAttribute('aria-pressed',i===j));document.querySelectorAll('.pn').forEach((p,j)=>p.hidden=i!==j)});
+const pt=[...$('pt').children],pcs=[...document.querySelectorAll('.pc')],sp=n=>{pt.forEach((b,j)=>{b.setAttribute('aria-selected',j===n);b.tabIndex=j===n?0:-1});pcs.forEach((c,j)=>c.hidden=j!==n);const t=$('pt'),b=pt[n];t.scrollTo({left:b.offsetLeft-t.offsetLeft-(t.clientWidth-b.offsetWidth)/2,behavior:'smooth'});sc()};
+pt.forEach((b,i)=>{b.onclick=()=>sp(i);b.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=(i+d+5)%5;sp(n);pt[n].focus()}}});
+}
+</script>
+<script src="three.min.js" async onload="pieza()"></script>
+<script>
+function pieza(){
+ const T=THREE,cv=document.getElementById('gl'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let R;
+ try{R=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch{cv.remove();return}
+ R.setPixelRatio(Math.min(devicePixelRatio,2));R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.15;
+ const S=new T.Scene(),C=new T.PerspectiveCamera(28,1,10,12000),E=new T.Scene();E.background=new T.Color(0xa9c4ba);
+ const pl=(x,y,z,w,h,i)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(i,i,i),side:2}));m.position.set(x,y,z);m.lookAt(0,0,0);E.add(m)};pl(0,9,2,10,5,9);pl(-9,2,4,3,9,6);pl(9,3,-2,3,8,4);
+ S.environment=new T.PMREMGenerator(R).fromScene(E,.03).texture;const sun=new T.DirectionalLight(0xffffff,1.6);sun.position.set(-.5,1,.9);S.add(sun);
+ const u={t:{value:0},a:{value:0},m:{value:0},p:{value:0}},G=new T.Group();S.add(G);
+ // cada línea es un tubo recto que la tarjeta gráfica ondula
+ const geo=new T.CylinderGeometry(1,1,1,10,260,true);geo.rotateZ(Math.PI/2);
+ const mat=c=>{const m=new T.MeshPhysicalMaterial({color:c,roughness:.3,clearcoat:1,clearcoatRoughness:.15});m.onBeforeCompile=s=>{Object.assign(s.uniforms,{uT:u.t,uA:u.a,uM:u.m,uP:u.p});
+  s.vertexShader='uniform float uT,uA,uM,uP;attribute float aK;float wv(float x,float k){float d=x-uM;return uA*(sin(x*2.+k*.22+uT)*.3*cos(k*.16-1.+uT*.35)+sin(x*3.6-k*.3-uT*.6)*.09+uP*.13*exp(-d*d*3.));}\n'+s.vertexShader.replace('#include <beginnormal_vertex>','vec4 ip=instanceMatrix*vec4(position,1.);float sl=(wv(ip.x+.01,aK)-wv(ip.x-.01,aK))/.02;vec3 objectNormal=normalize(vec3(-sl*normal.y/.021,normal.y/.021,normal.z/.021));').replace('#include <begin_vertex>','vec3 transformed=position;').replace('#include <project_vertex>','vec4 w0=instanceMatrix*vec4(position,1.);w0.x-=sl*normal.y*.021;w0.y+=wv(w0.x,aK);vec4 mvPosition=modelViewMatrix*w0;gl_Position=projectionMatrix*mvPosition;').replace('#include <defaultnormal_vertex>','vec3 transformedNormal=normalMatrix*objectNormal;')};return m};
+ const LN=8.4,X=new T.Matrix4(),D={};for(let k=0;k<17;k++){const c=k===8?0xF2AE1C:[0x0F7A62,0x4DB896,0xB5E3D2][k%3];(D[c]=D[c]||[]).push(k)}
+ for(const c in D){const g=geo.clone();g.setAttribute('aK',new T.InstancedBufferAttribute(new Float32Array(D[c]),1));const m=new T.InstancedMesh(g,mat(+c),D[c].length);D[c].forEach((k,i)=>m.setMatrixAt(i,X.makeScale(LN,.021,.021).setPosition(0,0,(k-8)*.12)));m.frustumCulled=false;G.add(m)}
+ const sl=[...document.querySelectorAll('.slot')];let W,H,mx=0,my=0,ax=0,ay=0,on=0,t0=performance.now(),run=true;
+ const size=()=>{W=innerWidth;H=innerHeight;R.setSize(W,H,false);C.aspect=W/H;C.position.z=H/2/Math.tan(14*Math.PI/180);C.updateProjectionMatrix()};size();addEventListener('resize',size);
+ addEventListener('pointermove',e=>{on=e.pointerType==='mouse'?1:0;mx=e.clientX;my=e.clientY},{passive:true});
+ const tick=now=>{if(run)requestAnimationFrame(tick);
+  let q=null,w=0;for(const e of sl){const r=e.getBoundingClientRect();if(!r.height)continue;const v=(Math.min(r.bottom,H)-Math.max(r.top,64))/r.height;if(v>w){w=v;q=r}}
+  w=Math.max(0,Math.min(1,(w-.2)/.65));w=w*w*(3-2*w);
+  // en los huecos van a todo color; el resto del tiempo siguen de fondo, suaves
+  const T0=(now-t0)/1000,mix=(a,b)=>a+(b-a)*w,sy=scrollY/H,bk=Math.max(W*.34,300);
+  const k=q?mix(bk,Math.min(q.height*.98,Math.max(W*.27,215))):bk,by=H*(.56+.1*Math.sin(sy*1.3)),cy=q?mix(by,q.top+q.height*.68):by;
+  cv.style.opacity=.2+.8*w*w*w;u.t.value=calm?0:T0*.5+sy*.5;u.a.value=calm?1:1-Math.pow(Math.max(0,1-T0/2),3);
+  ax+=((mx-W/2)/k-ax)*.05;u.m.value=ax;ay+=((on&&Math.abs(my-cy)<k?1:0)-ay)*.05;u.p.value=calm?0:ay;
+  G.position.set(0,H/2-cy,0);G.scale.setScalar(k);G.rotation.set(mix(.35,.62),-.25,mix(.06+.16*Math.sin(sy*.9),.06));R.render(S,C)};
+ requestAnimationFrame(tick);document.documentElement.classList.add('gl');
+ document.addEventListener('visibilitychange',()=>{const v=!document.hidden;if(v&&!run){run=true;requestAnimationFrame(tick)}run=v});
+}
+</script>
+</body>
+</html>
